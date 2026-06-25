@@ -1,0 +1,1120 @@
+<!doctype html>
+<html lang="en" class="scroll-smooth">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Md. Saiful Hasan | AI/ML Portfolio</title>
+    <meta name="title" content="Md. Saiful Hasan | AI/ML Portfolio" />
+    <meta
+      name="description"
+      content="Portfolio of Md. Saiful Hasan, a final-year CSE student at Daffodil International University, aspiring AI/ML engineer, and research-focused learner interested in AI, machine learning, and data science."
+    />
+    <meta
+      name="keywords"
+      content="Md. Saiful Hasan, AI ML Engineer, Data Science, Research Portfolio, DIU CSE, Machine Learning, Deep Learning, Computer Vision, Flutter, Firebase, OpenGL"
+    />
+    <meta name="author" content="Md. Saiful Hasan" />
+    <meta name="robots" content="index, follow" />
+
+    <meta property="og:type" content="website" />
+    <meta property="og:title" content="Md. Saiful Hasan" />
+    <meta
+      property="og:description"
+      content="Final-year CSE student, aspiring AI/ML engineer, and research-focused learner passionate about research and data science."
+    />
+    <meta property="og:image" content="assets/profile-main.png" />
+
+    <meta property="twitter:card" content="summary_large_image" />
+    <meta property="twitter:title" content="Md. Saiful Hasan" />
+    <meta
+      property="twitter:description"
+      content="Final-year CSE student, aspiring AI/ML engineer, and research-focused learner passionate about research and data science."
+    />
+    <meta property="twitter:image" content="assets/profile-main.png" />
+
+    <link
+      rel="icon"
+      href="data:image/svg+xml,<svg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 100 100%22><text y=%22.9em%22 font-size=%2290%22>✨</text></svg>"
+    />
+
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Raleway:ital,wght@0,100..900;1,100..900&display=swap"
+      rel="stylesheet"
+    />
+
+    <script type="application/ld+json">
+      {
+        "@context": "https://schema.org",
+        "@type": "Person",
+        "name": "Md. Saiful Hasan",
+        "image": "assets/profile-main.png",
+        "jobTitle": "Aspiring AI/ML Engineer",
+        "email": "hasan22205101403@diu.edu.bd",
+        "description": "Final-year Computer Science and Engineering student at Daffodil International University with interests in AI, machine learning, research, and data science.",
+        "sameAs": [
+          "https://github.com/SaifulHasanRafi",
+          "https://www.linkedin.com/in/md-saiful-hasan-808030293/"
+        ],
+        "knowsAbout": [
+          "Machine Learning",
+          "Deep Learning",
+          "Data Science",
+          "Computer Vision",
+          "Python",
+          "MySQL",
+          "Flutter",
+          "Firebase",
+          "OpenGL"
+        ]
+      }
+    </script>
+
+    <style>
+      body {
+        font-family: "Raleway", sans-serif;
+        color: #94a3b8;
+        background-color: #0b1120;
+        overflow-x: hidden;
+      }
+
+      .skip-link {
+        position: absolute;
+        top: -100px;
+        left: 0;
+        background: #22d3ee;
+        color: #0b1120;
+        padding: 8px;
+        z-index: 100;
+        transition: top 0.3s;
+      }
+
+      .skip-link:focus {
+        top: 0;
+      }
+
+      :focus-visible {
+        outline: 2px solid #22d3ee;
+        outline-offset: 4px;
+      }
+
+      .background-container {
+        position: fixed;
+        inset: 0;
+        z-index: -1;
+        overflow: hidden;
+      }
+
+      .grid-background {
+        position: absolute;
+        top: 0;
+        left: 0;
+        width: 200%;
+        height: 200%;
+        background-image:
+          linear-gradient(to right, rgba(30, 41, 59, 0.4) 1px, transparent 1px),
+          linear-gradient(to bottom, rgba(30, 41, 59, 0.4) 1px, transparent 1px);
+        background-size: 3rem 3rem;
+        animation: moveGrid 20s linear infinite;
+      }
+
+      @keyframes moveGrid {
+        0% {
+          transform: translate(0, 0);
+        }
+        100% {
+          transform: translate(-3rem, -3rem);
+        }
+      }
+
+      .spotlight {
+        position: fixed;
+        inset: 0;
+        z-index: 0;
+        pointer-events: none;
+        background: radial-gradient(
+          circle at var(--x) var(--y),
+          rgba(29, 78, 216, 0.15) 0%,
+          rgba(29, 78, 216, 0) 25%
+        );
+        transition: background 0.1s ease-out;
+      }
+
+      ::-webkit-scrollbar {
+        width: 8px;
+      }
+
+      ::-webkit-scrollbar-track {
+        background: #0b1120;
+      }
+
+      ::-webkit-scrollbar-thumb {
+        background: #1e293b;
+        border-radius: 10px;
+      }
+
+      ::-webkit-scrollbar-thumb:hover {
+        background: #334155;
+      }
+
+      .content-wrapper {
+        position: relative;
+        z-index: 1;
+      }
+
+      .header-nav {
+        background-color: rgba(11, 17, 32, 0.8);
+        backdrop-filter: blur(12px);
+        -webkit-backdrop-filter: blur(12px);
+        border-bottom: 1px solid #1e293b;
+        box-shadow: 0 5px 20px rgba(0, 0, 0, 0.2);
+      }
+
+      .nav-link {
+        transition:
+          background-color 0.3s ease,
+          color 0.3s ease;
+        padding: 0.5rem 1rem;
+        border-radius: 9999px;
+      }
+
+      .nav-link:hover,
+      .nav-link.active {
+        background-color: rgba(34, 211, 238, 0.1);
+        color: #67e8f9;
+      }
+
+      .alive-button {
+        transition:
+          background-color 0.3s ease,
+          border-color 0.3s ease,
+          color 0.3s ease !important;
+        border-radius: 9999px;
+      }
+
+      .profile-photo-container {
+        animation: float 6s ease-in-out infinite;
+      }
+
+      @keyframes float {
+        0% {
+          transform: translateY(0px);
+        }
+        50% {
+          transform: translateY(-10px);
+        }
+        100% {
+          transform: translateY(0px);
+        }
+      }
+
+      .profile-photo {
+        border: 4px solid #1e293b;
+        box-shadow: 0 10px 40px rgba(0, 0, 0, 0.3);
+        transition:
+          border-color 0.4s ease,
+          box-shadow 0.4s ease;
+      }
+
+      .profile-photo:hover {
+        border-color: #22d3ee;
+        box-shadow: 0 0 30px rgba(34, 211, 238, 0.3);
+      }
+
+      .base-card {
+        background-color: #1e293b;
+        border: 1px solid #334155;
+        border-radius: 1rem;
+        transition:
+          border-color 0.3s ease,
+          box-shadow 0.3s ease,
+          transform 0.3s ease;
+      }
+
+      .base-card:hover {
+        border-color: #22d3ee;
+        box-shadow: 0 15px 30px rgba(0, 0, 0, 0.3);
+        transform: translateY(-2px);
+      }
+
+      .skill-pill {
+        background-color: #1e293b;
+        border: 1px solid #334155;
+        transition:
+          background-color 0.4s ease,
+          color 0.4s ease,
+          opacity 0.4s ease;
+        padding: 0.5rem 1rem;
+        display: flex;
+        align-items: center;
+        border-radius: 9999px;
+      }
+
+      .skill-pill.dimmed {
+        opacity: 0.3;
+      }
+
+      .skill-pill:hover {
+        background-color: #334155;
+        color: #e2e8f0;
+      }
+
+      .project-tag,
+      .mini-tag {
+        background-color: rgba(34, 211, 238, 0.1);
+        color: #67e8f9;
+        transition: background-color 0.3s ease;
+      }
+
+      .project-tag:hover,
+      .mini-tag:hover {
+        background-color: rgba(34, 211, 238, 0.2);
+      }
+
+      .project-image-wrap {
+        height: 220px;
+        background: #0f172a;
+        border: 1px solid #334155;
+        border-radius: 0.9rem;
+        overflow: hidden;
+      }
+
+      .project-image-wrap img {
+        width: 100%;
+        height: 100%;
+        object-fit: cover;
+        display: block;
+      }
+
+      .modal-backdrop {
+        position: fixed;
+        inset: 0;
+        background: rgba(2, 6, 23, 0.86);
+        backdrop-filter: blur(12px);
+        -webkit-backdrop-filter: blur(12px);
+        display: none;
+        align-items: center;
+        justify-content: center;
+        z-index: 120;
+        padding: 1rem;
+      }
+
+      .modal-backdrop.open {
+        display: flex;
+      }
+
+      .modal-panel {
+        width: min(980px, 100%);
+        max-height: 90vh;
+        overflow: auto;
+        background: #0f172a;
+        border: 1px solid #334155;
+        border-radius: 1rem;
+        padding: 1rem;
+      }
+
+      .gallery-grid {
+        display: grid;
+        grid-template-columns: repeat(auto-fit, minmax(230px, 1fr));
+        gap: 1rem;
+      }
+
+      .gallery-grid img {
+        width: 100%;
+        border-radius: 0.75rem;
+        border: 1px solid #334155;
+        background: white;
+      }
+
+      .missing-image {
+        min-height: 180px;
+        border: 1px dashed #475569;
+        border-radius: 0.75rem;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        text-align: center;
+        color: #94a3b8;
+        padding: 1rem;
+        background: rgba(15, 23, 42, 0.8);
+      }
+
+      .section-note {
+        border: 1px dashed #334155;
+        border-radius: 1rem;
+        background: rgba(15, 23, 42, 0.55);
+      }
+
+      @media (max-width: 768px) {
+        .project-image-wrap {
+          height: 190px;
+        }
+      }
+    </style>
+  </head>
+
+  <body class="antialiased">
+    <a href="#home" class="skip-link">Skip to main content</a>
+    <div class="background-container">
+      <div class="grid-background"></div>
+      <div class="spotlight"></div>
+    </div>
+
+    <header class="sticky top-0 z-50 header-nav">
+      <div
+        class="content-wrapper max-w-5xl mx-auto px-4 sm:px-6 lg:px-8 py-4 flex items-center justify-between"
+      >
+        <a href="#home" class="font-extrabold tracking-tight text-slate-100">
+          Md. Saiful Hasan
+        </a>
+        <nav class="hidden md:flex items-center gap-1 text-sm font-semibold text-slate-400">
+          <a href="#skills" class="nav-link">Expertise</a>
+          <a href="#education" class="nav-link">Education</a>
+          <a href="#research" class="nav-link">Research</a>
+          <a href="#projects" class="nav-link">Projects</a>
+          <a href="#competitions" class="nav-link">Competitions</a>
+          <a href="#contact" class="nav-link">Contact</a>
+        </nav>
+      </div>
+    </header>
+
+    <div class="content-wrapper max-w-5xl mx-auto px-4 sm:px-6 lg:px-8">
+      <main id="home" class="py-12 sm:py-16 lg:py-20">
+        <div class="grid grid-cols-1 md:grid-cols-3 gap-8 items-center w-full">
+          <div class="md:col-span-1 flex justify-center md:justify-start">
+            <div class="profile-photo-container w-48 h-48 md:w-56 md:h-56">
+              <img
+                src="assets/profile-main.png"
+                alt="Md. Saiful Hasan"
+                loading="eager"
+                fetchpriority="high"
+                width="224"
+                height="224"
+                class="profile-photo w-full h-full object-cover rounded-full"
+              />
+            </div>
+          </div>
+
+          <div class="md:col-span-2 text-center">
+            <h1
+              class="text-4xl md:text-5xl font-extrabold tracking-tighter mb-2 text-slate-100"
+            >
+              Md. Saiful Hasan
+            </h1>
+            <h2
+              class="text-xl md:text-2xl font-semibold text-cyan-400 mb-4 tracking-tight"
+            >
+              Aspiring AI/ML Engineer | Research & Data Science Enthusiast
+            </h2>
+            <p
+              class="text-base sm:text-lg text-slate-400 max-w-xl mx-auto leading-relaxed mb-8 text-pretty"
+            >
+              Final-year CSE student at Daffodil International University with a
+              strong academic record and a focused interest in AI, machine
+              learning, computer vision, and data-driven research.
+            </p>
+            <div
+              class="flex flex-col sm:flex-row justify-center items-center gap-4"
+            >
+              <a
+                href="assets/CV%20of%20me.pdf"
+                target="_blank"
+                rel="noopener noreferrer"
+                class="alive-button bg-cyan-500 hover:bg-cyan-600 text-slate-900 font-bold py-3 px-8 text-lg w-full max-w-xs sm:w-auto text-center"
+                >View CV</a
+              >
+              <div class="flex items-center gap-4">
+                <a
+                  href="https://github.com/SaifulHasanRafi"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  class="alive-button border-2 border-slate-700 hover:border-cyan-400 p-3 text-slate-400 hover:text-cyan-400 transition-all duration-300"
+                  aria-label="GitHub Profile"
+                >
+                  <svg
+                    class="w-6 h-6"
+                    fill="currentColor"
+                    viewBox="0 0 24 24"
+                    aria-hidden="true"
+                  >
+                    <path
+                      fill-rule="evenodd"
+                      d="M12 2C6.477 2 2 6.477 2 12c0 4.418 2.865 8.168 6.839 9.492.5.092.682-.217.682-.482 0-.237-.009-.868-.014-1.703-2.782.605-3.369-1.343-3.369-1.343-.454-1.158-1.11-1.466-1.11-1.466-.908-.62.069-.608.069-.608 1.003.07 1.531 1.032 1.531 1.032.892 1.53 2.341 1.088 2.91.832.092-.647.35-1.088.636-1.338-2.22-.253-4.555-1.113-4.555-4.951 0-1.093.39-1.988 1.031-2.688-.103-.253-.446-1.272.098-2.65 0 0 .84-.27 2.75 1.026A9.564 9.564 0 0112 6.844c.85.004 1.705.115 2.504.337 1.909-1.296 2.747-1.027 2.747-1.027.546 1.379.203 2.398.1 2.651.64.7 1.03 1.595 1.03 2.688 0 3.848-2.338 4.695-4.566 4.943.359.309.678.92.678 1.855 0 1.338-.012 2.419-.012 2.747 0 .268.18.58.688.482A10.001 10.001 0 0022 12c0-5.523-4.477-10-10-10z"
+                      clip-rule="evenodd"
+                    />
+                  </svg>
+                </a>
+                <a
+                  href="https://www.linkedin.com/in/md-saiful-hasan-808030293/"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  class="alive-button border-2 border-slate-700 hover:border-cyan-400 p-3 text-slate-400 hover:text-cyan-400 transition-all duration-300"
+                  aria-label="LinkedIn Profile"
+                >
+                  <svg
+                    class="w-6 h-6"
+                    fill="currentColor"
+                    viewBox="0 0 24 24"
+                    aria-hidden="true"
+                  >
+                    <path
+                      d="M19 0h-14c-2.761 0-5 2.239-5 5v14c0 2.761 2.239 5 5 5h14c2.762 0 5-2.239 5-5v-14c0-2.761-2.238-5-5-5zm-11 19h-3v-11h3v11zm-1.5-12.268c-.966 0-1.75-.79-1.75-1.764s.784-1.764 1.75-1.764 1.75.79 1.75 1.764-.783 1.764-1.75 1.764zm13.5 12.268h-3v-5.604c0-3.368-4-3.113-4 0v5.604h-3v-11h3v1.765c1.396-2.586 7-2.777 7 2.476v6.759z"
+                    />
+                  </svg>
+                </a>
+              </div>
+            </div>
+          </div>
+        </div>
+      </main>
+
+      <section id="skills" class="py-12 sm:py-16 lg:py-20 text-center">
+        <h2
+          class="text-3xl font-bold tracking-tighter text-slate-100 mb-8 sm:mb-10"
+        >
+          My Expertise
+        </h2>
+        <div class="flex items-center justify-between gap-2 mb-6">
+          <div
+            class="px-3 sm:px-4 py-2 sm:py-2.5 rounded-full border border-slate-700 bg-slate-900/40 flex items-center justify-center min-w-[70px] sm:min-w-[80px]"
+          >
+            <span
+              id="selected-category-label"
+              class="text-[10px] sm:text-xs font-bold uppercase tracking-widest text-cyan-400"
+              >All</span
+            >
+          </div>
+          <div class="relative text-left">
+            <button
+              id="filter-toggle-btn"
+              class="alive-button flex items-center justify-center p-2 sm:p-2.5 text-slate-400 hover:text-cyan-400 hover:bg-slate-800/50 transition-all border border-slate-700 bg-slate-900/40 rounded-full"
+              aria-label="Filter Skills"
+              aria-expanded="false"
+            >
+              <svg
+                xmlns="http://www.w3.org/2000/svg"
+                width="18"
+                height="18"
+                viewBox="0 0 24 24"
+                fill="none"
+                stroke="currentColor"
+                stroke-width="2"
+                stroke-linecap="round"
+                stroke-linejoin="round"
+                aria-hidden="true"
+              >
+                <polygon points="22 3 2 3 10 12.46 10 19 14 21 14 12.46 22 3" />
+              </svg>
+            </button>
+            <div
+              id="filter-dropdown"
+              class="absolute right-0 mt-2 w-56 bg-slate-900/95 backdrop-blur-xl border border-slate-700 rounded-2xl shadow-2xl z-50 hidden overflow-hidden transition-all duration-300 transform origin-top-right opacity-0 scale-95"
+            >
+              <div
+                id="skills-filter-container"
+                class="p-2 flex flex-col gap-1"
+                role="menu"
+              ></div>
+            </div>
+          </div>
+        </div>
+        <div
+          id="skills-pills-container"
+          class="flex flex-wrap justify-center gap-3"
+        ></div>
+      </section>
+
+      <section id="education" class="py-12 sm:py-16 lg:py-20 text-center">
+        <h2
+          class="text-3xl font-bold mb-8 sm:mb-10 tracking-tighter text-slate-100"
+        >
+          Academic Journey
+        </h2>
+        <div class="base-card p-8 md:p-10">
+          <div class="flex flex-col items-center">
+            <svg
+              xmlns="http://www.w3.org/2000/svg"
+              class="h-12 w-12 text-slate-600 mb-6"
+              fill="none"
+              viewBox="0 0 24 24"
+              stroke="currentColor"
+              stroke-width="1"
+              aria-hidden="true"
+            >
+              <path
+                stroke-linecap="round"
+                stroke-linejoin="round"
+                d="M5 5a2 2 0 012-2h10a2 2 0 012 2v16l-7-3.5L5 21V5z"
+              />
+            </svg>
+            <blockquote
+              class="text-base sm:text-lg text-slate-300 italic leading-relaxed mb-6 text-justify text-pretty"
+            >
+              “My academic journey has been built on consistency, curiosity,
+              and disciplined effort. I believe a strong result is meaningful
+              only when it comes with real understanding, honest practice, and
+              the courage to explore beyond the classroom. From school to my
+              final year in CSE, I have tried to grow as a learner who values
+              fundamentals, research thinking, and practical problem solving.”
+            </blockquote>
+            <div class="border-t border-slate-700 w-full pt-6">
+              <h3 class="text-xl sm:text-2xl font-bold text-slate-100">
+                Daffodil International University
+              </h3>
+              <p class="text-base sm:text-lg font-medium text-slate-300 mt-1">
+                B.Sc. in Computer Science and Engineering
+              </p>
+              <p class="text-slate-400 mt-4 text-sm">
+                Final-Year Running Student • Current CGPA: 3.90
+              </p>
+              <div class="grid grid-cols-1 md:grid-cols-3 gap-4 mt-6 text-left">
+                <div class="base-card p-5">
+                  <h4 class="font-bold text-slate-100">B.Sc. in CSE</h4>
+                  <p class="text-slate-400 text-sm mt-1">
+                    Daffodil International University, Savar, Dhaka
+                  </p>
+                  <p class="text-cyan-400 font-semibold mt-2 text-sm">
+                    Current CGPA 3.90 / 4.00
+                  </p>
+                </div>
+                <div class="base-card p-5">
+                  <h4 class="font-bold text-slate-100">SSC</h4>
+                  <p class="text-slate-400 text-sm mt-1">
+                    Narottampur Union High School, Begumgonj, Noakhali
+                  </p>
+                  <p class="text-cyan-400 font-semibold mt-2 text-sm">
+                    GPA 5.00 (Golden)
+                  </p>
+                </div>
+                <div class="base-card p-5">
+                  <h4 class="font-bold text-slate-100">HSC</h4>
+                  <p class="text-slate-400 text-sm mt-1">
+                    Noakhali Government College, Noakhali
+                  </p>
+                  <p class="text-cyan-400 font-semibold mt-2 text-sm">
+                    GPA 5.00 (Golden)
+                  </p>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section id="research" class="py-12 sm:py-16 lg:py-20 text-center">
+        <h2
+          class="text-3xl font-bold mb-8 sm:mb-10 tracking-tighter text-slate-100"
+        >
+          Research Work
+        </h2>
+        <div id="research-grid" class="grid grid-cols-1 md:grid-cols-2 gap-8 text-left"></div>
+      </section>
+
+      <section id="projects" class="py-12 sm:py-16 lg:py-20 text-center">
+        <h2
+          class="text-3xl font-bold mb-8 sm:mb-10 tracking-tighter text-slate-100"
+        >
+          Featured Projects
+        </h2>
+        <div id="project-grid" class="grid grid-cols-1 md:grid-cols-2 gap-8 text-left"></div>
+      </section>
+
+      <section id="competitions" class="py-12 sm:py-16 lg:py-20 text-center">
+        <h2
+          class="text-3xl font-bold mb-8 sm:mb-10 tracking-tighter text-slate-100"
+        >
+          Competitions
+        </h2>
+        <div id="competition-grid" class="grid grid-cols-1 md:grid-cols-2 gap-8 text-left"></div>
+      </section>
+
+      <section id="activities" class="py-12 sm:py-16 lg:py-20 text-center">
+        <h2
+          class="text-3xl font-bold mb-8 sm:mb-10 tracking-tighter text-slate-100"
+        >
+          Extra-Curricular Activities
+        </h2>
+        <div id="activity-grid" class="grid grid-cols-1 md:grid-cols-2 gap-8 text-left"></div>
+      </section>
+
+      <section id="awards" class="py-12 sm:py-16 lg:py-20 text-center">
+        <h2
+          class="text-3xl font-bold mb-8 sm:mb-10 tracking-tighter text-slate-100"
+        >
+          Awards & Achievements
+        </h2>
+        <div id="award-grid" class="grid grid-cols-1 md:grid-cols-2 gap-8 text-left"></div>
+      </section>
+
+      <footer id="contact" class="py-12 sm:py-16 lg:py-20 text-center">
+        <h2 class="text-3xl font-bold mb-6 tracking-tighter text-slate-100">
+          Get In Touch
+        </h2>
+        <p
+          class="text-base sm:text-lg text-slate-400 mb-8 max-w-2xl mx-auto leading-relaxed text-pretty"
+        >
+          I am open to academic discussion, research collaboration, and
+          opportunities related to AI, machine learning, data science, and
+          software-based problem solving.
+        </p>
+        <div class="flex items-center justify-center gap-2 mb-8">
+          <a
+            href="mailto:hasan22205101403@diu.edu.bd"
+            class="px-4 py-2.5 rounded-full border border-slate-700 bg-slate-900/40 flex items-center justify-center max-w-[260px] sm:max-w-none hover:border-cyan-400/50 transition-all duration-300"
+          >
+            <span
+              id="email-text"
+              class="text-xs sm:text-base font-semibold text-cyan-400 truncate"
+              >hasan22205101403@diu.edu.bd</span
+            >
+          </a>
+          <button
+            id="copy-email-btn"
+            class="alive-button flex items-center justify-center p-2.5 text-slate-400 hover:text-cyan-400 hover:bg-slate-800/50 transition-all border border-slate-700 bg-slate-900/40 rounded-full"
+            aria-label="Copy Email"
+          >
+            <svg
+              xmlns="http://www.w3.org/2000/svg"
+              width="18"
+              height="18"
+              viewBox="0 0 24 24"
+              fill="none"
+              stroke="currentColor"
+              stroke-width="2"
+              stroke-linecap="round"
+              stroke-linejoin="round"
+              aria-hidden="true"
+            >
+              <rect width="14" height="14" x="8" y="8" rx="2" ry="2" />
+              <path d="M4 16c-1.1 0-2-.9-2-2V4c0-1.1.9-2 2-2h10c1.1 0 2 .9 2 2" />
+            </svg>
+          </button>
+        </div>
+      </footer>
+    </div>
+
+    <div id="preview-modal" class="modal-backdrop" aria-hidden="true">
+      <div class="modal-panel">
+        <div class="flex items-start justify-between gap-4 mb-4">
+          <div>
+            <p id="modal-label" class="text-xs uppercase tracking-widest font-bold text-cyan-400 mb-2">
+              Preview
+            </p>
+            <h3 id="modal-title" class="text-2xl font-bold text-slate-100">
+              Preview
+            </h3>
+          </div>
+          <button
+            id="close-modal"
+            class="alive-button border border-slate-700 text-slate-300 hover:text-cyan-400 px-4 py-2"
+          >
+            Close
+          </button>
+        </div>
+        <p id="modal-description" class="text-slate-400 mb-5 leading-relaxed"></p>
+        <div id="modal-gallery" class="gallery-grid"></div>
+      </div>
+    </div>
+
+    <script>
+      const spotlight = document.querySelector(".spotlight");
+      document.addEventListener("mousemove", (e) => {
+        spotlight.style.setProperty("--x", e.clientX + "px");
+        spotlight.style.setProperty("--y", e.clientY + "px");
+      });
+
+      const skillsData = [
+        { name: "Python", categories: ["Programming", "AI/ML", "Data Science"] },
+        { name: "Java", categories: ["Programming"] },
+        { name: "C", categories: ["Programming"] },
+        { name: "JavaScript", categories: ["Programming"] },
+        { name: "HTML", categories: ["Programming"] },
+        { name: "CSS", categories: ["Programming"] },
+        { name: "Machine Learning", categories: ["AI/ML"] },
+        { name: "Deep Learning", categories: ["AI/ML"] },
+        { name: "Computer Vision", categories: ["AI/ML"] },
+        { name: "CNN", categories: ["AI/ML"] },
+        { name: "Transformer", categories: ["AI/ML"] },
+        { name: "Swin Transformer", categories: ["AI/ML"] },
+        { name: "Pandas", categories: ["Data Science"] },
+        { name: "Scikit-learn", categories: ["Data Science", "AI/ML"] },
+        { name: "MySQL", categories: ["Database"] },
+        { name: "Firebase", categories: ["Database", "Tools"] },
+        { name: "Git", categories: ["Tools"] },
+        { name: "GitHub", categories: ["Tools"] },
+        { name: "Kaggle", categories: ["Tools"] },
+        { name: "Google Colab", categories: ["Tools"] },
+        { name: "OpenGL", categories: ["Tools"] },
+        { name: "Microsoft Word", categories: ["Microsoft Tools"] },
+        { name: "Microsoft Excel", categories: ["Microsoft Tools"] },
+        { name: "Microsoft PowerPoint", categories: ["Microsoft Tools"] },
+      ];
+
+      const skillCategories = [
+        "All",
+        "Programming",
+        "AI/ML",
+        "Data Science",
+        "Database",
+        "Tools",
+        "Microsoft Tools",
+      ];
+
+      const researchPapers = [
+        {
+          status: "Ongoing Journal Paper",
+          title:
+            "Beyond RGB Bias: Color Dependency and Lightweight Custom Modeling for Colorectal Cancer Histology Classification",
+          description:
+            "A research study investigating how color information affects deep learning performance in colorectal cancer histology classification, with baseline comparison and custom model development.",
+          tags: ["Histology", "Color Dependency", "Deep Learning", "Custom Model"],
+        },
+        {
+          status: "Ongoing Conference Paper",
+          title:
+            "Swin-LesionNet: A Long–Short Range Lesion-Aware Hybrid Network for Apple Foliar Disease Classification",
+          description:
+            "A lesion-aware hybrid model that combines Swin-Tiny with a lightweight CNN lesion branch, attention, residual adapter, focal loss, three-seed evaluation, confusion matrices, and robustness testing.",
+          tags: ["Swin Transformer", "Plant Pathology", "Hybrid Network", "Macro-F1"],
+        },
+      ];
+
+      const projects = [
+        {
+          name: "Airline Management System",
+          description:
+            "A Java Swing-based academic software project with a XAMPP-hosted database, built to practice GUI design and database connectivity.",
+          technologies: ["Java", "Swing", "XAMPP", "Database"],
+          link: "https://github.com/SaifulHasanRafi/Airline-Management-System",
+        },
+        {
+          name: "Rock-Paper-Scissors — AI-Powered Web Game",
+          description:
+            "A web-based Rock-Paper-Scissors game where a player competes against an AI that learns from previous moves to improve its predictions. The game offers Easy, Medium, and Hard difficulty levels, each using a different prediction strategy. The interface provides real-time feedback, and the first to score five points wins the match.",
+          technologies: ["HTML", "CSS", "JavaScript", "AI Prediction"],
+          link: "https://github.com/SaifulHasanRafi/Rock-Paper-Scissors",
+        },
+        {
+          name: "Moon Land — OpenGL Scene with 3D Rocket Launch & Moon Landing",
+          description:
+            "An interactive OpenGL computer graphics simulation featuring a 3D rocket launch environment, animated campus scene, scene switching, and a moon landing sequence using core graphics algorithms, 2D/3D transformations, animation, and real-time keyboard controls.",
+          technologies: ["OpenGL", "Computer Graphics", "3D Animation", "Transformations"],
+          link: "https://github.com/SaifulHasanRafi/Moon-Landing",
+        },
+        {
+          name: "NextStore — Full-Stack Mobile E-Commerce Application",
+          description:
+            "A team-based Flutter and Firebase mobile e-commerce application with customer/admin roles, secure authentication, real-time product browsing, dynamic cart management, coupons, order handling, and admin-side product control.",
+          technologies: ["Flutter", "Firebase", "Firestore", "Mobile App", "Team Project"],
+          link: "https://github.com/RaisulKayesRaka/NextStore",
+        },
+      ];
+
+      const competitions = [
+        {
+          title: "Take-Off Programming Contest",
+          description:
+            "Participated in a programming contest focused on algorithmic thinking, logical reasoning, and time-bound coding.",
+          images: [],
+        },
+        {
+          title: "Programming Contest (Spring 2024) — Unlock the Algorithm",
+          description:
+            "Participated in another season of Unlock the Algorithm, continuing algorithmic practice and competitive thinking.",
+          images: [],
+        },
+        {
+          title: "Prompt Battle — Prompt Engineering Contest 2025",
+          description:
+            "Achieved a leading position in DIU Prompt Battle, demonstrating creativity, prompt design ability, and applied AI thinking.",
+          images: [],
+        },
+      ];
+
+      const activities = [
+        {
+          title: "DIU Mini Marathon 2024",
+          description: "Participant in the 5 KM category.",
+          images: [],
+        },
+        {
+          title:
+            "Student Development Workshop: Leadership Skills & Emotional Intelligence — DIU",
+          description:
+            "Participant in a student development workshop focused on leadership, communication, and emotional intelligence.",
+          images: [],
+        },
+      ];
+
+      const awards = [
+        {
+          title: "Dean's Award 2025",
+          description:
+            "Recognized for outstanding academic performance at Daffodil International University.",
+          images: [],
+        },
+        {
+          title: "Prompt Battle — Leading Position",
+          description:
+            "Achieved a leading position in DIU's Prompt Engineering Contest 2025.",
+          images: [],
+        },
+      ];
+
+      const filterContainer = document.getElementById("skills-filter-container");
+      const filterToggleBtn = document.getElementById("filter-toggle-btn");
+      const filterDropdown = document.getElementById("filter-dropdown");
+      const skillsPillsContainer = document.getElementById("skills-pills-container");
+      const selectedCategoryLabel = document.getElementById("selected-category-label");
+
+      skillCategories.forEach((category) => {
+        const button = document.createElement("button");
+        button.className =
+          "skill-filter-btn w-full text-left px-4 py-2.5 text-sm font-semibold transition-colors hover:bg-slate-800/80 text-slate-400 hover:text-cyan-400 rounded-lg";
+        button.textContent = category;
+        button.dataset.category = category;
+        filterContainer.appendChild(button);
+      });
+
+      skillsData.forEach((skill) => {
+        const skillElement = document.createElement("div");
+        skillElement.className = "skill-pill";
+        skillElement.dataset.categories = JSON.stringify(skill.categories);
+        skillElement.innerHTML = `<span class="text-sm font-medium">${skill.name}</span>`;
+        skillsPillsContainer.appendChild(skillElement);
+      });
+
+      const filterButtons = document.querySelectorAll(".skill-filter-btn");
+      const allSkillPills = document.querySelectorAll(".skill-pill");
+
+      const toggleDropdown = (show) => {
+        const isShowing =
+          show !== undefined ? show : filterDropdown.classList.contains("hidden");
+
+        if (isShowing) {
+          filterDropdown.classList.remove("hidden");
+          filterToggleBtn.setAttribute("aria-expanded", "true");
+          setTimeout(() => {
+            filterDropdown.classList.remove("opacity-0", "scale-95");
+            filterDropdown.classList.add("opacity-100", "scale-100");
+          }, 10);
+        } else {
+          filterDropdown.classList.remove("opacity-100", "scale-100");
+          filterDropdown.classList.add("opacity-0", "scale-95");
+          filterToggleBtn.setAttribute("aria-expanded", "false");
+          setTimeout(() => {
+            filterDropdown.classList.add("hidden");
+          }, 300);
+        }
+      };
+
+      filterToggleBtn.addEventListener("click", (e) => {
+        e.stopPropagation();
+        toggleDropdown();
+      });
+
+      document.addEventListener("click", (e) => {
+        if (!filterDropdown.contains(e.target) && e.target !== filterToggleBtn) {
+          toggleDropdown(false);
+        }
+      });
+
+      filterButtons.forEach((button) => {
+        button.addEventListener("click", () => {
+          const selectedCategory = button.dataset.category;
+          selectedCategoryLabel.textContent = selectedCategory;
+
+          filterButtons.forEach((btn) => {
+            btn.classList.remove("bg-cyan-500/10", "text-cyan-400");
+            btn.classList.add("text-slate-400");
+          });
+
+          button.classList.add("bg-cyan-500/10", "text-cyan-400");
+          button.classList.remove("text-slate-400");
+
+          allSkillPills.forEach((pill) => {
+            const pillCategories = JSON.parse(pill.dataset.categories);
+            if (
+              selectedCategory === "All" ||
+              pillCategories.includes(selectedCategory)
+            ) {
+              pill.classList.remove("dimmed");
+            } else {
+              pill.classList.add("dimmed");
+            }
+          });
+
+          setTimeout(() => toggleDropdown(false), 200);
+        });
+      });
+
+      if (filterButtons.length > 0) {
+        filterButtons[0].click();
+      }
+
+      const createTags = (items) =>
+        items
+          .map(
+            (item) =>
+              `<span class="project-tag text-xs font-semibold px-3 py-1 rounded-full">${item}</span>`,
+          )
+          .join("");
+
+      const openModal = (title, label, description, images) => {
+        document.getElementById("modal-title").textContent = title;
+        document.getElementById("modal-label").textContent = label;
+        document.getElementById("modal-description").textContent = description;
+        const gallery = document.getElementById("modal-gallery");
+        gallery.innerHTML = "";
+
+        if (!images || images.length === 0) {
+          gallery.innerHTML =
+            '<div class="missing-image">No image uploaded for this item yet.</div>';
+        } else {
+          images.forEach((src, index) => {
+            const img = document.createElement("img");
+            img.src = src;
+            img.alt = `${title} image ${index + 1}`;
+            img.onerror = () => {
+              const fallback = document.createElement("div");
+              fallback.className = "missing-image";
+              fallback.innerHTML =
+                "Image file not found:<br><span class='text-cyan-400 font-semibold'>" +
+                src +
+                "</span><br>Add this file inside the project folder to show the real preview.";
+              img.replaceWith(fallback);
+            };
+            gallery.appendChild(img);
+          });
+        }
+
+        document.getElementById("preview-modal").classList.add("open");
+        document.getElementById("preview-modal").setAttribute("aria-hidden", "false");
+      };
+
+      const closeModal = () => {
+        document.getElementById("preview-modal").classList.remove("open");
+        document.getElementById("preview-modal").setAttribute("aria-hidden", "true");
+      };
+
+      document.getElementById("close-modal").addEventListener("click", closeModal);
+      document.getElementById("preview-modal").addEventListener("click", (e) => {
+        if (e.target.id === "preview-modal") closeModal();
+      });
+      document.addEventListener("keydown", (e) => {
+        if (e.key === "Escape") closeModal();
+      });
+
+      const researchGrid = document.getElementById("research-grid");
+      researchPapers.forEach((paper) => {
+        const card = document.createElement("div");
+        card.className = "base-card p-6 flex flex-col";
+        card.innerHTML = `
+          <p class="text-xs uppercase tracking-widest font-bold text-cyan-400 mb-3">${paper.status}</p>
+          <h3 class="text-lg sm:text-xl font-bold mb-3 text-slate-100">${paper.title}</h3>
+          <p class="text-sm sm:text-base text-slate-400 mb-4 leading-relaxed flex-grow text-pretty text-justify">${paper.description}</p>
+          <div class="flex items-center flex-wrap gap-2">${createTags(paper.tags)}</div>
+        `;
+        researchGrid.appendChild(card);
+      });
+
+      const projectGrid = document.getElementById("project-grid");
+      projects.forEach((project) => {
+        const card = document.createElement("div");
+        card.className = "base-card p-6 flex flex-col";
+        card.innerHTML = `
+          <h3 class="text-lg sm:text-xl font-bold mb-2 text-slate-100">${project.name}</h3>
+          <p class="text-sm sm:text-base text-slate-400 mb-4 leading-relaxed flex-grow text-pretty text-justify">${project.description}</p>
+          <div class="flex items-center flex-wrap gap-2 mb-6">${createTags(project.technologies)}</div>
+          <a href="${project.link}" target="_blank" rel="noopener noreferrer" class="inline-flex items-center gap-2 text-cyan-400 font-semibold hover:text-cyan-300 transition-colors group mt-auto" aria-label="View ${project.name} on GitHub">
+            View Project
+            <svg xmlns="http://www.w3.org/2000/svg" class="h-5 w-5 transition-transform group-hover:translate-x-1" viewBox="0 0 20 20" fill="currentColor" aria-hidden="true">
+              <path fill-rule="evenodd" d="M10.293 3.293a1 1 0 011.414 0l6 6a1 1 0 010 1.414l-6 6a1 1 0 01-1.414-1.414L14.586 11H3a1 1 0 110-2h11.586l-4.293-4.293a1 1 0 010-1.414z" clip-rule="evenodd"></path>
+            </svg>
+          </a>
+        `;
+        projectGrid.appendChild(card);
+      });
+
+      const renderSimpleCards = (containerId, items, label) => {
+        const container = document.getElementById(containerId);
+        items.forEach((item) => {
+          const card = document.createElement("div");
+          card.className = "base-card p-6 flex flex-col";
+          const hasImages = item.images && item.images.length > 0;
+          card.innerHTML = `
+            <h3 class="text-lg sm:text-xl font-bold mb-2 text-slate-100">${item.title}</h3>
+            <p class="text-sm sm:text-base text-slate-400 mb-5 leading-relaxed flex-grow text-pretty text-justify">${item.description}</p>
+            ${
+              hasImages
+                ? `<button class="preview-btn inline-flex items-center gap-2 text-cyan-400 font-semibold hover:text-cyan-300 transition-colors group mt-auto" data-title="${item.title}" data-label="${label}" data-description="${item.description}" data-images='${JSON.stringify(item.images)}'>
+                    View Certificate Image
+                    <svg xmlns="http://www.w3.org/2000/svg" class="h-5 w-5 transition-transform group-hover:translate-x-1" viewBox="0 0 20 20" fill="currentColor" aria-hidden="true">
+                      <path fill-rule="evenodd" d="M10.293 3.293a1 1 0 011.414 0l6 6a1 1 0 010 1.414l-6 6a1 1 0 01-1.414-1.414L14.586 11H3a1 1 0 110-2h11.586l-4.293-4.293a1 1 0 010-1.414z" clip-rule="evenodd"></path>
+                    </svg>
+                  </button>`
+                : ""
+            }
+          `;
+          container.appendChild(card);
+        });
+      };
+
+      renderSimpleCards("competition-grid", competitions, "Competition Certificate");
+      renderSimpleCards("activity-grid", activities, "Activity Certificate");
+      renderSimpleCards("award-grid", awards, "Achievement Certificate");
+
+      document.addEventListener("click", (e) => {
+        const btn = e.target.closest(".preview-btn");
+        if (!btn) return;
+        openModal(
+          btn.dataset.title,
+          btn.dataset.label,
+          btn.dataset.description,
+          JSON.parse(btn.dataset.images || "[]"),
+        );
+      });
+
+      const copyEmailBtn = document.getElementById("copy-email-btn");
+      const emailText = document.getElementById("email-text").textContent.trim();
+
+      const copyIcon = `
+        <svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+          <rect width="14" height="14" x="8" y="8" rx="2" ry="2" />
+          <path d="M4 16c-1.1 0-2-.9-2-2V4c0-1.1.9-2 2-2h10c1.1 0 2 .9 2 2" />
+        </svg>
+      `;
+
+      const checkIcon = `
+        <svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="text-green-400">
+          <polyline points="20 6 9 17 4 12" />
+        </svg>
+      `;
+
+      copyEmailBtn.addEventListener("click", async (e) => {
+        e.preventDefault();
+        try {
+          await navigator.clipboard.writeText(emailText);
+          copyEmailBtn.innerHTML = checkIcon;
+          copyEmailBtn.classList.add("border-green-500/50", "bg-green-500/10");
+
+          setTimeout(() => {
+            copyEmailBtn.innerHTML = copyIcon;
+            copyEmailBtn.classList.remove("border-green-500/50", "bg-green-500/10");
+          }, 2000);
+        } catch (err) {
+          const textArea = document.createElement("textarea");
+          textArea.value = emailText;
+          textArea.style.position = "fixed";
+          textArea.style.left = "-9999px";
+          document.body.appendChild(textArea);
+          textArea.select();
+          document.execCommand("copy");
+          document.body.removeChild(textArea);
+        }
+      });
+    </script>
+  </body>
+</html>
